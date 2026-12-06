@@ -1,6 +1,6 @@
 <div align="center">
   <img src="assets/images/icon.png" width="112" alt="光之来路项目图标">
-  <h1>光之来路 · SKY-Campus</h1>
+  <h1>光之来路</h1>
   <p><strong>循光而行，走进长春理工大学的校史。</strong></p>
   <p>1958—2026</p>
   <p><a href="https://lovesky514514-cmd.github.io/SKY-Campus/">在线体验（Pages 启用后）</a> · <a href="NOTICE.md">史料与许可</a> · <a href="https://github.com/lovesky514514-cmd/SKY-Campus/issues">反馈与版权联系</a></p>
